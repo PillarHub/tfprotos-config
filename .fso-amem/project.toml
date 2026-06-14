@@ -1,0 +1,6 @@
+[project]
+name = "pillar-tfprotos-config"
+slug = "pillar-tfprotos-config"
+
+[amem]
+server = "https://amem.flusci.org"
